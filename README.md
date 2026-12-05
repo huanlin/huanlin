@@ -17,11 +17,11 @@ Hi there! 👋
 ## Recent writing (近期文章)
 
 <!-- BLOG-POST-LIST:START -->
+- [C# 15 擴充索引子](https://www.huanlintalk.com/2026/12/csharp-15-extension-indexers.html)
+- [C# 15 聯合型別：以信用卡付款為例](https://www.huanlintalk.com/2026/12/csharp-15-union-types.html)
+- [.NET 11 的 Runtime Async：方法暫停後，怎麼記得執行到哪裡？](https://www.huanlintalk.com/2026/12/net-11-await-execution-path.html)
 - [《C# 不可變資料設計》第一章節錄](https://www.huanlintalk.com/2026/11/immutable-design-in-csharp.html)
 - [新書上架：《C# 不可變資料設計》](https://www.huanlintalk.com/2026/10/new-book-csharp-immutable-data-design.html)
-- [Ippo Books 線上書店限時五折優惠](https://www.huanlintalk.com/2026/09/ippo-books-limited-time-offer.html)
-- [C# 15 - 封閉階層（closed hierachies）](https://www.huanlintalk.com/2026/09/csharp-15-closed-hierarchies.html)
-- [C# 15 - 聯合型別 &lpar;Union Types&rpar;](https://www.huanlintalk.com/2026/09/csharp-15-union-types.html)
 <!-- BLOG-POST-LIST:END -->
 
 ## Recent fun discoveries（最近的發現的有趣玩意）
