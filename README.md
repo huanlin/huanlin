@@ -17,11 +17,11 @@ Hi there! 👋
 ## Recent writing (近期文章)
 
 <!-- BLOG-POST-LIST:START -->
+- [AI + BDD 實際對話案例：從模糊需求到功能規格](https://www.huanlintalk.com/2026/12/a-practical-ai-bdd-example.html)
 - [AI + BDD 實戰入門：從具體範例到行為規格](https://www.huanlintalk.com/2026/12/why-bdd-with-ai.html)
 - [AI + BDD 實戰入門：當寫程式不再困難](https://www.huanlintalk.com/2026/12/ai-bdd-when-coding-gets-easy.html)
 - [在 C# record 中使用計算屬性的陷阱](https://www.huanlintalk.com/2026/12/3-caching-pitfalls-in-c-records.html)
 - [《深入淺出 .NET 10 併發程式設計》改版通知](https://www.huanlintalk.com/2026/12/concurrency-in-net-10-book-update.html)
-- [C# 15 擴充索引子](https://www.huanlintalk.com/2026/12/csharp-15-extension-indexers.html)
 <!-- BLOG-POST-LIST:END -->
 
 ## Recent fun discoveries（最近的發現的有趣玩意）
